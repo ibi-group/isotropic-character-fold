@@ -81,7 +81,7 @@ _characterFold('ⓈⓊⓃⓈⓗⒾⓃⒺ'); // returns "SUNSHINE"
 ```javascript
 import _characterFold from 'isotropic-character-fold';
 
-const _searchItems({
+const _searchItems = ({
     items,
     query
 }) => {
