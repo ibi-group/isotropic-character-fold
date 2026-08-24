@@ -1,4 +1,13 @@
-# Changelog
+# isotropic-character-fold Changelog
+
+## 0.9.1 - 2026-08-23
+
+### Changed
+
+- Recommends `node ^26.7.0` / `npm ^11.19.0`.
+- `repository` now uses npm's preferred object form with explicit `type` and `url` properties rather than the `github:` shorthand. This is package metadata only.
+
+No runtime behavior changed in this release.
 
 ## 0.9.0 - 2026-07-15
 
@@ -47,7 +56,8 @@ This is a behavior change in the folded output. If you have persisted folded str
 
 - Test suite migrated from Mocha to the built-in `node --test` runner.
 - The Babel toolchain (`@babel/cli`, `@babel/core`, `@babel/preset-env`, `babel-preset-minify`, `babel-plugin-transform-line`, `@babel/register`) and the `build` / `prepare` build scripts were removed.
-- `isotropic-dev-dependencies` updated to `~0.4.0`; the separately pinned `eslint` dev dependency was dropped, since the correct version now comes from `isotropic-dev-dependencies`.
+- `isotropic-dev-dependencies` updated to `~0.4.0`.
+- The separately pinned `eslint` dev dependency was dropped, since the correct version now comes from `isotropic-dev-dependencies`.
 - The folding regular expressions were extracted into their own modules so they can be built and reused independently.
 - `description` and `keywords` expanded for npm discoverability.
 - README example corrected (a malformed `const _searchItems({...})` declaration).
@@ -56,7 +66,7 @@ This is a behavior change in the folded output. If you have persisted folded str
 
 ### Changed
 
-- A comprehensive README was added, covering the folding rules, normalization behavior, and worked examples for search, slug generation, and sorting.
+- A comprehensive README was added, covering the folding rules, normalization behavior, and examples for search, slug generation, and sorting.
 - `eslint` pinned at `~9.8.0` as a direct dev dependency to guarantee the intended version is installed; `isotropic-dev-dependencies` bumped to `~0.3.1`.
 
 No runtime behavior changed in this release.
